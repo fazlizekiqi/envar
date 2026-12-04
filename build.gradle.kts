@@ -6,11 +6,15 @@ plugins {
 }
 
 group = "com.fazlizekiqi"
-version = "2.4"
+version = "3.0"
 
 repositories {
     gradlePluginPortal()
     mavenCentral()
+}
+
+dependencies {
+    implementation("org.yaml:snakeyaml:2.2")
 }
 
 // Configure Gradle IntelliJ Plugin
